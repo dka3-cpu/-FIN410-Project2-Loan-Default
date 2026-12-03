@@ -1,6 +1,6 @@
 # Predicting Loan Defaults with Machine Learning
 
-FIN 410 Project 2 — Individual project. Team member: [Replace with your full name before submission].
+derelle FIN 410 Project 2 — Individual project. Team member: [Replace with your full name before submission].
 
 ## Problem and data
 Predict next-month credit card default, rather than actual loan origination outcomes. The UCI Default of Credit Card Clients dataset contains 30,000 Taiwanese customers and 23 explanatory variables. Source: https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients (CC BY 4.0; I-Cheng Yeh, 2009). The included CSV is converted from the original UCI XLS, retaining its two header rows and all records. License: https://creativecommons.org/licenses/by/4.0/.
